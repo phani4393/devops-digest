@@ -3,7 +3,7 @@ name: Weekly DevOps Digest
 on:
   schedule:
     # Sunday 7:00 PM CT. CDT is UTC-5, so 00:00 UTC Monday.
-    - cron: '0 0 * * 1'
+  #  - cron: '0 0 * * 1'
   workflow_dispatch:  # allow manual trigger
 
 permissions:
